@@ -34,7 +34,6 @@ On the default run, 15,911 raw rows become 15,729 clean rows (157 duplicate orde
 |---|---|
 | ![Monthly revenue](docs/monthly_revenue.png) | ![Revenue by category](docs/revenue_by_category.png) |
 | ![City x category](docs/city_category_heatmap.png) | ![Customer segments](docs/customer_segments.png) |
-![Dashboard](docs-dashboard.png)
 
 _Charts are generated from the pipeline output by `src/make_charts.py`._
 
